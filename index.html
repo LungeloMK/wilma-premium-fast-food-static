@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en" class="dark">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>The Wilma - Premium Fast Food</title>
+		<!-- Tailwind Play CDN for utility classes (keeps look identical) -->
+		<script src="https://cdn.tailwindcss.com"></script>
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body class="font-sans antialiased bg-slate-950 text-white">
+		<main class="bg-slate-950 text-white">
+			<!-- Header -->
+			<header id="site-header" class="fixed w-full top-0 z-50 transition-all duration-300 bg-transparent">
+				<nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
+					<a href="#" class="text-3xl font-bold gradient-text">🍔 THE WILMA</a>
+
+								<div id="desktop-menu" class="hidden md:flex gap-8 items-center">
+									<a href="#menu" class="nav-link">Menu</a>
+									<a href="#about" class="nav-link">About</a>
+									<a href="#reviews" class="nav-link">Reviews</a>
+									<a href="#contact" class="nav-link">Contact</a>
+									<button class="btn-primary">Order Now</button>
+								</div>
+
+					<button id="mobile-menu-button" class="md:hidden text-yellow-400 text-2xl">☰</button>
+				</nav>
+
+						<div id="mobile-menu" class="absolute top-full left-0 right-0 bg-slate-950/95 backdrop-blur-md md:hidden flex flex-col gap-4 p-4 hidden">
+							<a href="#menu" class="nav-link">Menu</a>
+							<a href="#about" class="nav-link">About</a>
+							<a href="#reviews" class="nav-link">Reviews</a>
+							<a href="#contact" class="nav-link">Contact</a>
+							<button class="btn-primary w-full">Order Now</button>
+						</div>
+			</header>
+
+			<!-- Hero -->
+			<section class="pt-32 pb-20 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+				<div class="absolute inset-0 -z-10">
+					<div class="absolute top-0 left-1/4 w-96 h-96 bg-yellow-400/10 rounded-full blur-3xl"></div>
+					<div class="absolute bottom-0 right-1/4 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl"></div>
+				</div>
+
+				<div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+					<div id="hero-text" class="transition-all duration-1000 transform opacity-100 translate-x-0">
+						<h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">
+							The Wilma is a<span class="gradient-text"> Premium </span>
+							Fast Food Yearns to
+						</h1>
+						<p class="text-xl text-slate-300 mb-8 leading-relaxed">Experience the extraordinary blend of crispy textures, juicy flavors, and premium ingredients. Every bite tells a story of quality and passion for exceptional fast food.</p>
+						<div class="flex gap-4">
+							<button class="btn-primary">Order Now</button>
+							<button class="btn-secondary">Learn More</button>
+						</div>
+					</div>
+
+					<div id="hero-image" class="transition-all duration-1000 transform opacity-100 translate-y-0">
+									<div class="relative">
+										<div class="absolute inset-0 bg-gradient-to-br from-yellow-400/20 to-amber-500/20 rounded-2xl blur-2xl"></div>
+										  <img src="assets/premium-gourmet-burger.png" alt="The Wilma Burger" class="relative rounded-2xl shadow-2xl hover:scale-105 transition-transform duration-300" />
+									</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- Featured -->
+			<section class="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-slate-900/50">
+				<div class="max-w-7xl mx-auto">
+					<div class="text-center mb-8 sm:mb-12">
+						<h2 class="text-3xl sm:text-5xl font-bold mb-3 sm:mb-4">We Offer Exceptional Quality <span class="gradient-text">Chicken</span></h2>
+						<p class="text-slate-300 text-sm sm:text-lg px-2">Discover our most popular dishes</p>
+					</div>
+
+					<div id="featured-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+						<!-- Items injected by JS -->
+					</div>
+				</div>
+			</section>
+
+			<!-- Menu -->
+			<section id="menu" class="py-16 sm:py-20 px-4 sm:px-6 lg:px-8">
+				<div class="max-w-7xl mx-auto">
+					<h2 class="text-3xl sm:text-5xl font-bold text-center mb-8 sm:mb-12">Our <span class="gradient-text">Menu</span></h2>
+					<div id="menu-categories" class="flex gap-2 sm:gap-4 mb-8 sm:mb-12 overflow-x-auto pb-4 justify-center flex-wrap"></div>
+					<div id="menu-items" class="max-w-3xl mx-auto bg-slate-800/50 backdrop-blur p-6 sm:p-8 rounded-xl"></div>
+				</div>
+			</section>
+
+			<!-- About -->
+			<section id="about" class="py-20 px-4 sm:px-6 lg:px-8 bg-slate-900/50">
+				<div class="max-w-7xl mx-auto">
+					<div class="grid md:grid-cols-2 gap-12 items-center">
+									<div>
+										  <img src="assets/bustling-restaurant-kitchen.png" alt="Our kitchen" class="rounded-xl shadow-2xl" />
+									</div>
+						<div>
+							<h2 class="text-5xl font-bold mb-6">We Have Excellent Of
+								<span class="gradient-text"> Quality</span> Chicken
+							</h2>
+							<p class="text-slate-300 text-lg mb-6 leading-relaxed">At The Wilma, we believe that great fast food is about more than just speed. It's about quality, freshness, and the passion we pour into every meal we prepare. We source the finest ingredients from trusted suppliers and prepare everything with care.</p>
+							<ul class="space-y-3 mb-8">
+								<li class="flex gap-3 items-center text-slate-300"><span class="text-yellow-400 text-xl">✓</span> 100% Fresh Ingredients</li>
+								<li class="flex gap-3 items-center text-slate-300"><span class="text-yellow-400 text-xl">✓</span> Expert Chefs</li>
+								<li class="flex gap-3 items-center text-slate-300"><span class="text-yellow-400 text-xl">✓</span> Hygienic Preparation</li>
+								<li class="flex gap-3 items-center text-slate-300"><span class="text-yellow-400 text-xl">✓</span> Fast Delivery</li>
+							</ul>
+							<button class="btn-primary">Discover More</button>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- Testimonials -->
+			<section id="reviews" class="py-20 px-4 sm:px-6 lg:px-8">
+				<div class="max-w-7xl mx-auto">
+					<h2 class="text-5xl font-bold text-center mb-12">What Our
+						<span class="gradient-text"> Customers Say</span>
+					</h2>
+
+					<div id="testimonials-grid" class="grid md:grid-cols-3 gap-8 mb-8"></div>
+
+					<div class="flex justify-center gap-4">
+						<button id="testimonial-prev" class="btn-secondary px-6">← Previous</button>
+						<button id="testimonial-next" class="btn-primary px-6">Next →</button>
+					</div>
+				</div>
+			</section>
+
+			<!-- Contact -->
+			<section id="contact" class="py-20 px-4 sm:px-6 lg:px-8 bg-slate-900/50">
+				<div class="max-w-4xl mx-auto">
+					<h2 class="text-5xl font-bold text-center mb-4">Get In <span class="gradient-text">Touch</span></h2>
+					<p class="text-slate-300 text-center mb-12">Have questions? We're here to help! Send us a message.</p>
+
+					<div class="grid md:grid-cols-2 gap-12">
+						<div class="space-y-8">
+							<div>
+								<h3 class="text-yellow-400 font-bold mb-2">📍 Location</h3>
+								<p class="text-slate-300">123 Food Street, Flavor City, FC 12345</p>
+							</div>
+							<div>
+								<h3 class="text-yellow-400 font-bold mb-2">📞 Phone</h3>
+								<p class="text-slate-300">+1 (555) 123-4567</p>
+							</div>
+							<div>
+								<h3 class="text-yellow-400 font-bold mb-2">✉️ Email</h3>
+								<p class="text-slate-300">hello@thewilma.com</p>
+							</div>
+							<div>
+								<h3 class="text-yellow-400 font-bold mb-2">🕐 Hours</h3>
+								<p class="text-slate-300">Mon - Fri: 10:00 AM - 11:00 PM</p>
+								<p class="text-slate-300">Sat - Sun: 11:00 AM - 12:00 AM</p>
+							</div>
+						</div>
+
+						<form id="contact-form" class="space-y-4">
+							<div id="contact-success" class="hidden bg-green-500/20 border border-green-500 text-green-400 px-4 py-3 rounded-lg">✓ Thank you! We'll get back to you soon.</div>
+							<input type="text" name="name" placeholder="Your Name" required class="w-full px-4 py-3 bg-slate-800 border border-slate-700 rounded-lg focus:border-yellow-400 focus:outline-none text-white placeholder-slate-500" />
+							<input type="email" name="email" placeholder="Your Email" required class="w-full px-4 py-3 bg-slate-800 border border-slate-700 rounded-lg focus:border-yellow-400 focus:outline-none text-white placeholder-slate-500" />
+							<input type="tel" name="phone" placeholder="Your Phone" class="w-full px-4 py-3 bg-slate-800 border border-slate-700 rounded-lg focus:border-yellow-400 focus:outline-none text-white placeholder-slate-500" />
+							<textarea name="message" placeholder="Your Message" rows="4" required class="w-full px-4 py-3 bg-slate-800 border border-slate-700 rounded-lg focus:border-yellow-400 focus:outline-none text-white placeholder-slate-500 resize-none"></textarea>
+							<button type="submit" class="btn-primary w-full">Send Message</button>
+						</form>
+					</div>
+				</div>
+			</section>
+
+			<!-- Footer -->
+			<footer class="bg-slate-950 border-t border-slate-800 py-12 px-4 sm:px-6 lg:px-8">
+				<div class="max-w-7xl mx-auto">
+					<div class="grid md:grid-cols-4 gap-8 mb-8">
+						<div>
+							<h3 class="text-2xl font-bold gradient-text mb-4">🍔 THE WILMA</h3>
+							<p class="text-slate-400">Serving excellence in fast food since 2020.</p>
+						</div>
+						<div>
+							<h4 class="text-yellow-400 font-bold mb-4">Quick Links</h4>
+							<ul class="space-y-2 text-slate-400">
+								<li><a href="#menu" class="hover:text-yellow-400 transition-colors">Menu</a></li>
+								<li><a href="#about" class="hover:text-yellow-400 transition-colors">About</a></li>
+								<li><a href="#reviews" class="hover:text-yellow-400 transition-colors">Reviews</a></li>
+								<li><a href="#contact" class="hover:text-yellow-400 transition-colors">Contact</a></li>
+							</ul>
+						</div>
+						<div>
+							<h4 class="text-yellow-400 font-bold mb-4">Follow Us</h4>
+							<ul class="space-y-2 text-slate-400">
+								<li><a href="#" class="hover:text-yellow-400 transition-colors">Facebook</a></li>
+								<li><a href="#" class="hover:text-yellow-400 transition-colors">Instagram</a></li>
+								<li><a href="#" class="hover:text-yellow-400 transition-colors">Twitter</a></li>
+								<li><a href="#" class="hover:text-yellow-400 transition-colors">TikTok</a></li>
+							</ul>
+						</div>
+						<div>
+							<h4 class="text-yellow-400 font-bold mb-4">Newsletter</h4>
+							<p class="text-slate-400 mb-4">Subscribe for exclusive offers</p>
+							<div class="flex">
+								<input type="email" placeholder="Your email" class="flex-1 px-4 py-2 bg-slate-800 rounded-l-lg focus:outline-none text-white placeholder-slate-600" />
+								<button class="bg-yellow-400 text-slate-900 px-4 py-2 rounded-r-lg hover:bg-yellow-500 transition-colors font-semibold">Subscribe</button>
+							</div>
+						</div>
+					</div>
+
+					<div class="border-t border-slate-800 pt-8">
+						<div class="flex flex-col md:flex-row justify-between items-center text-slate-400 text-sm">
+							<p>© 2025 The Wilma - All rights reserved.</p>
+							<div class="flex gap-6 mt-4 md:mt-0">
+								<a href="#" class="hover:text-yellow-400 transition-colors">Privacy Policy</a>
+								<a href="#" class="hover:text-yellow-400 transition-colors">Terms of Service</a>
+								<a href="#" class="hover:text-yellow-400 transition-colors">Cookie Policy</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</footer>
+		</main>
+		<script src="script.js"></script>
+	</body>
+</html>
